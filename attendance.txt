@@ -1,0 +1,3 @@
+Attendance Details
+Student:Divya
+Status:Present
